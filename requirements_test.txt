@@ -6,8 +6,8 @@ pytest-homeassistant-custom-component==0.13.375
 # harness. Versions must match that component's own manifest for the HA release
 # pinned above.
 gazetteer-matcher==1.2.0
-hassil==3.13.0
-home-assistant-intents==2026.11.25
+hassil==3.13.1
+home-assistant-intents==2026.12.1
 
 # Pulled in transitively by the ai_task platform's dependency chain.
 PyTurboJPEG==2.6.1
